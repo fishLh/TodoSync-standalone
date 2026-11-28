@@ -1,6 +1,9 @@
 # migrated to standalone repository
 name: 同步到 MS Todo
 
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
 
